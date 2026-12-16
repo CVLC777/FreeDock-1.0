@@ -1,0 +1,25 @@
+# ---- 编译产物 ----
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# ---- 本机收纳数据与日志（不入库） ----
+自由收纳数据/
+*.log
+error.log
+*.dmp
+
+# ---- 备份 / 临时文件 ----
+*.bak
+*.tmp
+*_备份_*
+*.zip
+*.rar
+
+# ---- 编辑器 / 系统垃圾 ----
+.vs/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
