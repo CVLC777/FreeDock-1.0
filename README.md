@@ -1,6 +1,12 @@
 # 自由收纳（FreeDock）1.0
 
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)
+![Version](https://img.shields.io/badge/Version-v1.0-orange.svg)
+
 一款 Windows 桌面图标收纳工具：把散落桌面的程序、文件夹、文档收进一条可自由调整的悬浮收纳条，支持横条 / 方框两种形态、自定义背景图与背景视频、多开分区，本地运行、完全不联网。
+
+> 协议：[MIT License](LICENSE) ｜ 变更记录：[CHANGELOG.md](CHANGELOG.md) ｜ 参与贡献：[CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
@@ -38,9 +44,9 @@
 
 ## 🚀 快速开始
 
-1. 在 Releases 下载最新版压缩包，解压到任意目录。
-2. 双击 `自由收纳.exe` 即可使用，无需安装、无需联网。
-3. 想要开机自动启动：运行 `一键添加自启动.exe`；不想要了运行 `一键取消自启动.exe`。
+1. 在 Releases 下载最新版压缩包 `FreeDock-1.0.zip`，解压到任意目录。
+2. 双击 `自由收纳.exe`（Release 附件名 `FreeDock.exe`）即可使用，无需安装、无需联网。
+3. 想要开机自动启动：运行 `一键添加自启动.exe`（附件 `AutoStart-Add.exe`）；不想要了运行 `一键取消自启动.exe`（附件 `AutoStart-Del.exe`）。
 4. 详细操作见包内 `使用说明.txt`。
 
 > 关闭窗口不等于退出：右键托盘图标 → 退出。
@@ -68,7 +74,11 @@ FreeDock-1.0/
 ├─ 一键添加自启动.exe      # 开机自启动工具
 ├─ 一键取消自启动.exe      # 取消自启动工具
 ├─ 使用说明.txt
-├─ README.md
+├─ README.md               # 项目说明
+├─ LICENSE                 # MIT 开源协议
+├─ CHANGELOG.md            # 版本变更记录
+├─ CONTRIBUTING.md          # 贡献指南
+├─ .gitignore              # 忽略编译产物 / 本机数据 / 日志
 ├─ src/
 │  ├─ BarsV6.cs          # 主程序源码
 │  ├─ AutoStartAdd.cs     # 自启动工具源码
